@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Master</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🧠 MemoryMaster</div>
+
+    <div class="nav-items">
+        <div class="nav-item active" data-theme="emoji">😀 Emoji</div>
+        <div class="nav-item" data-theme="flags">🌍 Flags</div>
+        <div class="nav-item" data-theme="animals">🐶 Animals</div>
+        <div class="nav-item" data-theme="cartoon">🎭 Cartoon</div>
+        <div class="nav-item" data-theme="ipl">🏏 IPL</div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="hero-card">
+
+        <h1>Test Your Memory</h1>
+        <p>Select your challenge and number of players to begin.</p>
+
+        <div class="controls">
+
+            <div class="input-group">
+                <label for="players">Players</label>
+                <select id="players">
+                    <option value="1">1 Player</option>
+                    <option value="2">2 Players</option>
+                    <option value="3">3 Players</option>
+                    <option value="4">4 Players</option>
+                </select>
+            </div>
+
+            <button class="play-btn" id="playBtn">▶ Start Game</button>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- LINK JS FILE -->
+<script src="index.js"></script>
+
+</body>
+</html>
